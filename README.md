@@ -1,6 +1,6 @@
 ## Hi, I'm Ahmed 👋
 
-I'm a 4th-year electrical engineering student with a passion for building things. I have interned at several companies and worked across several teams, projects and tech stacks. Currently, I am interested in distributed systems, data and AI infrastructure. I strive to be a reliable teammate, a curious learner, and a driven builder. Currently, I am seeking new grad opportunities.
+I'm a 4th-year electrical engineering student with a passion for building things. I have interned at several companies and worked across several teams, projects and tech stacks. I am interested in distributed systems, data and AI infrastructure. I strive to be a reliable teammate, a curious learner, and a driven builder. Currently, I am seeking new grad opportunities.
 
 - LinkedIn: https://www.linkedin.com/in/8ahmed8/
 - Email: <a href="mailto:sahmedanwer&#64;hotmail&#46;com">sahmedanwer[at]hotmail[dot]com</a>
